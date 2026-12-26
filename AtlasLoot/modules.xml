@@ -1,0 +1,10 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+    <Script file="Modules\Catalog.lua"/>
+    <Script file="Data\OriginalWoW.lua"/>
+    <Script file="Data\BurningCrusade.lua"/>
+    <Script file="Data\Crafting.lua"/>
+    <Script file="Data\WorldEvents.lua"/>
+    <Script file="Data\WrathoftheLichKing.lua"/>
+    <Script file="Data\Sirus.lua"/>
+    <Script file="Data\PVP.lua"/>
+</Ui>
